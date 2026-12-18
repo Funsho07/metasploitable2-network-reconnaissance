@@ -1,0 +1,20 @@
+
+; <<>> DiG 9.20.30-1-Debian <<>> -x 192.168.56.103
+;; global options: +cmd
+;; Got answer:
+;; ->>HEADER<<- opcode: QUERY, status: NXDOMAIN, id: 25821
+;; flags: qr aa rd ra; QUERY: 1, ANSWER: 0, AUTHORITY: 1, ADDITIONAL: 1
+
+;; OPT PSEUDOSECTION:
+; EDNS: version: 0, flags:; udp: 1432
+;; QUESTION SECTION:
+;103.56.168.192.in-addr.arpa.	IN	PTR
+
+;; AUTHORITY SECTION:
+168.192.in-addr.arpa.	10800	IN	SOA	localhost. nobody.invalid. 1 3600 1200 604800 10800
+
+;; Query time: 8 msec
+;; SERVER: 192.168.1.1#53(192.168.1.1) (UDP)
+;; WHEN: Wed Dec 16 21:45:05 EST 2026
+;; MSG SIZE  rcvd: 115
+

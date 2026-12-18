@@ -1,0 +1,30 @@
+# Nmap 7.991 scan initiated Wed Dec 16 21:41:01 2026 as: /usr/lib/nmap/nmap -sU --top-ports 20 -sV -oA udp 192.168.56.103
+Nmap scan report for 192.168.56.103
+Host is up (0.0038s latency).
+
+PORT      STATE         SERVICE      VERSION
+53/udp    open          domain       ISC BIND 9.4.2
+67/udp    closed        dhcps
+68/udp    open|filtered dhcpc
+69/udp    open|filtered tftp
+123/udp   closed        ntp
+135/udp   closed        msrpc
+137/udp   open          netbios-ns   Microsoft Windows netbios-ns (workgroup: WORKGROUP)
+138/udp   open|filtered netbios-dgm
+139/udp   closed        netbios-ssn
+161/udp   closed        snmp
+162/udp   closed        snmptrap
+445/udp   closed        microsoft-ds
+500/udp   closed        isakmp
+514/udp   closed        syslog
+520/udp   closed        route
+631/udp   closed        ipp
+1434/udp  closed        ms-sql-m
+1900/udp  closed        upnp
+4500/udp  closed        nat-t-ike
+49152/udp closed        unknown
+MAC Address: 08:00:27:23:53:FF (Oracle VirtualBox virtual NIC)
+Service Info: Host: METASPLOITABLE; OS: Windows; CPE: cpe:/o:microsoft:windows
+
+Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Wed Dec 16 21:43:05 2026 -- 1 IP address (1 host up) scanned in 123.98 seconds
