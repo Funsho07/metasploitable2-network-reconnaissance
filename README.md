@@ -102,7 +102,7 @@ These are observations in a deliberately vulnerable lab, not proof that each ite
 
 See [`commands.sh`](commands.sh) for the command sequence. Run it only against systems you own or are explicitly authorised to assess.
 
-The raw Nmap outputs (`initial.*`, `all-tcp.*`, `services.*`, `udp.*`) and enumeration text files were saved on the Kali VM during the exercise. Copy those into a `results/` folder if you want the raw scan artifacts included in the GitHub repository.
+The raw Nmap outputs (`initial.*`, `all-tcp.*`, `services.*`, `udp.*`) and enumeration text files are included in the `results/` directory. These files preserve the original scan evidence generated during the exercise.
 
 ## Disclaimer
 
